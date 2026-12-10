@@ -23,10 +23,10 @@ Estou construindo minha trajetória na computação por meio de estudos, projeto
 <details>
   <summary>Clique para ver os projetos (4)</summary>
   
-- "Calculadora Baseada em Texto em C" (https://neps.academy/br/project/11) — calculadora interativa desenvolvida para o terminal.
-- "Plano de Desenvolvimento Individual" (https://neps.academy/br/project/62) — planejamento de metas e acompanhamento do desenvolvimento pessoal e profissional.
-- "Como dar um Feedback Assertivo" (https://neps.academy/br/project/61) — atividade sobre comunicação e colaboração em equipes.
-- "Autoavaliação Inicial de Soft Skills: Análise SWOT" (https://neps.academy/br/project/60) — reflexão sobre competências, oportunidades e pontos de desenvolvimento.
+- [Calculadora Baseada em Texto em C](https://neps.academy/br/project/11) — calculadora interativa desenvolvida para o terminal.
+- [Plano de Desenvolvimento Individual](https://neps.academy/br/project/62) — planejamento de metas e acompanhamento do desenvolvimento pessoal e profissional.
+- [Como dar um Feedback Assertivo](https://neps.academy/br/project/61) — atividade sobre comunicação e colaboração em equipes.
+- [Autoavaliação Inicial de Soft Skills: Análise SWOT](https://neps.academy/br/project/60) — reflexão sobre competências, oportunidades e pontos de desenvolvimento.
 </details>
 
 🏆 **Conquistas acadêmicas:**
@@ -63,8 +63,8 @@ Estou construindo minha trajetória na computação por meio de estudos, projeto
 - Alocação Dinâmica e Arquivos
 - Introdução à Programação
  </details>
-  
+ 
 🌐 **Onde me encontrar:**
-- Neps Academy: "Marcos Glenderson Da Silva Cardoso" (https://neps.academy/br/user/48422)
-- Instagram: "@glenderson_123go"
-(https://www.instagram.com/glenderson_123go?dmpr=MXB2MWlvemJmY2ZxNg==)
+- Neps Academy: [Marcos Glenderson Da Silva Cardoso](https://neps.academy/br/user/48422)
+- Instagram: [@glenderson_123go](https://www.instagram.com/glenderson_123go?dmpr=MXB2MWlvemJmY2ZxNg==)
+
