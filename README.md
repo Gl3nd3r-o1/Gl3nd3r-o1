@@ -1,16 +1,62 @@
-## Hi there 👋
+# Olá! Eu sou Glenderson 👋
 
-<!--
-**Gl3nd3r-o1/Gl3nd3r-o1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+📍 Belém, Pará, Brasil
 
-Here are some ideas to get you started:
+Sou estudante do Ensino Médio e tenho interesse em tecnologia e programação.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Estou construindo minha trajetória na computação por meio de estudos, projetos práticos e programação competitiva. Atualmente, busco fortalecer minha lógica de programação, aprender novas ferramentas e desenvolver minhas habilidades técnicas e pessoais.
+
+🚀 **Sobre mim:**
+- 💻 Estudando programação e desenvolvimento de software.
+- 📚 Aprendendo e praticando C e C++.
+- 🧠 Interessado em algoritmos, estruturas de dados e resolução de problemas.
+- 🏅 Participante de olimpíadas acadêmicas, especialmente nas áreas de matemática e tecnologia.
+- 🌱 Sempre buscando aprender e evoluir.
+
+🛠️ **Tecnologias e conhecimentos:**
+- Linguagens: C e C++.
+- Fundamentos: lógica de programação, técnicas de programação e estruturas de dados.
+- Em desenvolvimento: Git e GitHub.
+
+📂 **Projetos e atividades:**
+*Alguns dos projetos e atividades que desenvolvi durante minha formação:*
+- "Calculadora Baseada em Texto em C" (https://neps.academy/br/project/11) — calculadora interativa desenvolvida para o terminal.
+- "Plano de Desenvolvimento Individual" (https://neps.academy/br/project/62) — planejamento de metas e acompanhamento do desenvolvimento pessoal e profissional.
+- "Como dar um Feedback Assertivo" (https://neps.academy/br/project/61) — atividade sobre comunicação e colaboração em equipes.
+- "Autoavaliação Inicial de Soft Skills: Análise SWOT" (https://neps.academy/br/project/60) — reflexão sobre competências, oportunidades e pontos de desenvolvimento.
+
+🏆 **Conquistas acadêmicas:**
+*Algumas das minhas conquistas em olimpíadas:*
+- 🥇 OLITEF — Medalha de Ouro Nacional (2025).
+- 🥇 Canguru de Matemática — Medalha de Ouro Nacional (2025).
+- 🥉 OBA — Medalha de Bronze Nacional (2025).
+- 🥉 OBMEP — Medalhas de Bronze Nacional e Regional (2025).
+- 🥉 Canguru de Matemática — Medalha de Bronze Nacional (2024).
+- 🥉 OBMEP — Medalha de Bronze Regional (2024).
+- 🥈 OBMEP — Medalha de Prata Regional (2023).
+- 🥉 OBMEP — Medalha de Bronze Nacional (2023).
+- Também recebi menções honrosas nacionais na OBMEP em 2024 e 2025.
+
+📜 **Formação complementar:**
+*Cursos e certificados realizados pela Neps Academy:*
+- Soft Skills Essenciais para Devs
+- Geometria Plana Essencial
+- Padrões e Regularidades
+- Incógnitas, Variáveis e Funções
+- Estratégias Avançadas de Programação
+- Raciocínio Numérico e Demonstrações
+- Introdução à Programação Competitiva
+- Fundamentos das Estruturas de Dados
+- Introdução às Ferramentas de Depuração
+- Do C para o C++
+- Alocação Dinâmica e Arquivos
+- Introdução à Programação
+
+🌐 **Onde me encontrar:**
+- Neps Academy: "Marcos Glenderson Da Silva Cardoso" (https://neps.academy/br/user/48422)
+- Instagram: "@glenderson_123go"
+(https://www.instagram.com/glenderson_123go?dmpr=MXB2MWlvemJmY2ZxNg==)
+
+---
+
+Este perfil está em constante construção, assim como minha jornada na tecnologia. Cada projeto, estudo e desafio representa uma nova oportunidade de aprendizado. 🚀
