@@ -20,13 +20,20 @@ Estou construindo minha trajetória na computação por meio de estudos, projeto
 
 📂 **Projetos e atividades:**
 *Alguns dos projetos e atividades que desenvolvi durante minha formação:*
+<details>
+  <summary>Clique para ver os projetos (4)</summary>
+  
 - "Calculadora Baseada em Texto em C" (https://neps.academy/br/project/11) — calculadora interativa desenvolvida para o terminal.
 - "Plano de Desenvolvimento Individual" (https://neps.academy/br/project/62) — planejamento de metas e acompanhamento do desenvolvimento pessoal e profissional.
 - "Como dar um Feedback Assertivo" (https://neps.academy/br/project/61) — atividade sobre comunicação e colaboração em equipes.
 - "Autoavaliação Inicial de Soft Skills: Análise SWOT" (https://neps.academy/br/project/60) — reflexão sobre competências, oportunidades e pontos de desenvolvimento.
+</details>
 
 🏆 **Conquistas acadêmicas:**
 *Algumas das minhas conquistas em olimpíadas:*
+<details>
+  <summary>Clique para ver as conquistas (10)</summary>
+  
 - 🥇 OLITEF — Medalha de Ouro Nacional (2025).
 - 🥇 Canguru de Matemática — Medalha de Ouro Nacional (2025).
 - 🥉 OBA — Medalha de Bronze Nacional (2025).
@@ -36,9 +43,13 @@ Estou construindo minha trajetória na computação por meio de estudos, projeto
 - 🥈 OBMEP — Medalha de Prata Regional (2023).
 - 🥉 OBMEP — Medalha de Bronze Nacional (2023).
 - Também recebi menções honrosas nacionais na OBMEP em 2024 e 2025.
+</details>
 
 📜 **Formação complementar:**
 *Cursos e certificados realizados pela Neps Academy:*
+<details>
+  <summary>Clique para ver os cursos (12)</summary>
+  
 - Soft Skills Essenciais para Devs
 - Geometria Plana Essencial
 - Padrões e Regularidades
@@ -51,12 +62,9 @@ Estou construindo minha trajetória na computação por meio de estudos, projeto
 - Do C para o C++
 - Alocação Dinâmica e Arquivos
 - Introdução à Programação
-
+ </details>
+  
 🌐 **Onde me encontrar:**
 - Neps Academy: "Marcos Glenderson Da Silva Cardoso" (https://neps.academy/br/user/48422)
 - Instagram: "@glenderson_123go"
 (https://www.instagram.com/glenderson_123go?dmpr=MXB2MWlvemJmY2ZxNg==)
-
----
-
-Este perfil está em constante construção, assim como minha jornada na tecnologia. Cada projeto, estudo e desafio representa uma nova oportunidade de aprendizado. 🚀
