@@ -10,7 +10,7 @@ Estou construindo minha trajetória na computação por meio de estudos, projeto
 - Participante de olimpíadas acadêmicas, especialmente nas áreas de matemática e tecnologia.
 
 **Tecnologias e conhecimentos:**
-- Linguagens: C e C++.
+- Linguagens:  ![](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white) ![](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 - Fundamentos: lógica de programação, técnicas de programação e estruturas de dados.
 
 **Conquistas acadêmicas:**
