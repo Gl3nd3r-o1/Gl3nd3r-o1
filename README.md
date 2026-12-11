@@ -1,6 +1,6 @@
-# Olá! Eu sou Glenderson
+# Olá! Eu sou o Glenderson
 
-Sou estudante do Ensino Médio e tenho interesse em tecnologia e programação.
+Sou estudante do Ensino Médio e tenho interesse em matemática, tecnologia e programação.
 
 Estou construindo minha trajetória na computação por meio de estudos, projetos práticos e programação competitiva. Atualmente, busco fortalecer minha lógica de programação, aprender novas ferramentas e desenvolver minhas habilidades técnicas e pessoais.
 
