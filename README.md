@@ -28,25 +28,6 @@ Estou construindo minha jornada na computação por meio de estudos, projetos pr
 - 🥉 OBMEP — Medalha de Bronze Nacional (2023).
 - Também recebi menções honrosas nacionais na OBMEP em 2024 e 2025.
 </details>
-
-**Formação complementar:**
-*Cursos e certificados realizados pela Neps Academy:*
-<details>
-  <summary>Clique para ver os cursos (12)</summary>
-  
-- Soft Skills Essenciais para Devs
-- Geometria Plana Essencial
-- Padrões e Regularidades
-- Incógnitas, Variáveis e Funções
-- Estratégias Avançadas de Programação
-- Raciocínio Numérico e Demonstrações
-- Introdução à Programação Competitiva
-- Fundamentos das Estruturas de Dados
-- Introdução às Ferramentas de Depuração
-- Do C para o C++
-- Alocação Dinâmica e Arquivos
-- Introdução à Programação
- </details>
  
 **Onde me encontrar:**
 - Neps Academy: [Marcos Glenderson Da Silva Cardoso](https://neps.academy/br/user/48422)
