@@ -21,7 +21,7 @@ Estou construindo minha jornada na computação por meio de estudos, projetos pr
 - 🥇 OLITEF — Medalha de Ouro Nacional (2025).
 - 🥇 Canguru de Matemática — Medalha de Ouro Nacional (2025).
 - 🥉 OBA — Medalha de Bronze Nacional (2025).
-- 🥉 OBMEP — Medalhas de Bronze Nacional e Regional (2025).
+- 🥉 OBMEP — Medalhas de Bronze Regional (2025).
 - 🥉 Canguru de Matemática — Medalha de Bronze Nacional (2024).
 - 🥉 OBMEP — Medalha de Bronze Regional (2024).
 - 🥈 OBMEP — Medalha de Prata Regional (2023).
